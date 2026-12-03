@@ -8,3 +8,4 @@ elif rol == "USER" and clave == "sEcrETO" and token == "s":
     print("Entraste Bienvenido!!")
 else:
     print("Error...")
+
